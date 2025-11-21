@@ -1,0 +1,829 @@
+[{
+  "_id": {
+    "$oid": "573a1392f29313caabcd99a3"
+  },
+  "plot": "Junta is hated by the people in the village where she lives, especially by the women, who suspect her of being a witch. Only she can climb the nearby mountains to a cave high up, whence a ...",
+  "genres": [
+    "Drama",
+    "Fantasy",
+    "Mystery"
+  ],
+  "runtime": 85,
+  "cast": [
+    "Leni Riefenstahl",
+    "Mathias Wieman",
+    "Beni Fèhrer",
+    "Max Holzboer"
+  ],
+  "poster": "https://m.media-amazon.com/images/M/MV5BNTQ1NTMzMTQtODIyYS00MTAxLWE1NTgtZGFkZTE2YmZkZmNjXkEyXkFqcGdeQXVyNTA2NDc4OA@@._V1_SY1000_SX677_AL_.jpg",
+  "title": "The Blue Light",
+  "fullplot": "Junta is hated by the people in the village where she lives, especially by the women, who suspect her of being a witch. Only she can climb the nearby mountains to a cave high up, whence a mysterious blue light glows when the moon is full. Many young men of the village have died trying to follow her. She is driven out of town, and takes to living in the mountains. Eventually she shares the secret of the blue light with one man, and he betrays it.",
+  "languages": [
+    "German",
+    "Italian"
+  ],
+  "released": {
+    "$date": {
+      "$numberLong": "-1125100800000"
+    }
+  },
+  "directors": [
+    "Leni Riefenstahl",
+    "Bèla Balèzs"
+  ],
+  "writers": [
+    "Bèla Balèzs",
+    "Leni Riefenstahl (story)"
+  ],
+  "awards": {
+    "wins": 1,
+    "nominations": 1,
+    "text": "1 win & 1 nomination."
+  },
+  "lastupdated": "2015-08-03 01:02:12.350000000",
+  "year": 1932,
+  "imdb": {
+    "rating": 7,
+    "votes": 727,
+    "id": 22694
+  },
+  "countries": [
+    "Germany"
+  ],
+  "type": "movie",
+  "tomatoes": {
+    "viewer": {
+      "rating": 3.7,
+      "numReviews": 325,
+      "meter": 61
+    },
+    "dvd": {
+      "$date": "2006-08-22T00:00:00.000Z"
+    },
+    "critic": {
+      "rating": 5.6,
+      "numReviews": 8,
+      "meter": 75
+    },
+    "lastUpdated": {
+      "$date": "2015-08-14T18:39:12.000Z"
+    },
+    "rotten": 2,
+    "fresh": 6
+  },
+  "num_mflix_comments": 0
+},
+{
+  "_id": {
+    "$oid": "573a1392f29313caabcd99e3"
+  },
+  "plot": "A young French soldier in World War I is overcome with guilt when he kills a German soldier who, like himself, is a musically gifted conscript, each having attended the same musical ...",
+  "genres": [
+    "Drama"
+  ],
+  "runtime": 76,
+  "cast": [
+    "Lionel Barrymore",
+    "Nancy Carroll",
+    "Phillips Holmes",
+    "Louise Carter"
+  ],
+  "num_mflix_comments": 2,
+  "poster": "https://m.media-amazon.com/images/M/MV5BYzJlMDZjM2QtNWU4Ny00ZGRiLTljNjctZGZjNGM2ZmIzN2I1XkEyXkFqcGdeQXVyMjUxODE0MDY@._V1_SY1000_SX677_AL_.jpg",
+  "title": "Broken Lullaby",
+  "fullplot": "A young French soldier in World War I is overcome with guilt when he kills a German soldier who, like himself, is a musically gifted conscript, each having attended the same musical conservatory in France. The fact that the incident occurred in war does not assuage his guilt. He travels to Germany to meet the man's family.",
+  "languages": [
+    "English"
+  ],
+  "released": {
+    "$date": {
+      "$numberLong": "-1197244800000"
+    }
+  },
+  "directors": [
+    "Ernst Lubitsch"
+  ],
+  "writers": [
+    "Maurice Rostand (play)",
+    "Reginald Berkeley (adaptation)",
+    "Samson Raphaelson (screenplay)",
+    "Ernest Vajda (screenplay)"
+  ],
+  "awards": {
+    "wins": 0,
+    "nominations": 1,
+    "text": "1 nomination."
+  },
+  "lastupdated": "2015-08-19 00:33:29.483000000",
+  "year": 1932,
+  "imdb": {
+    "rating": 7.6,
+    "votes": 499,
+    "id": 22725
+  },
+  "countries": [
+    "USA"
+  ],
+  "type": "movie",
+  "tomatoes": {
+    "viewer": {
+      "rating": 4,
+      "numReviews": 119,
+      "meter": 100
+    },
+    "production": "Paramount Pictures",
+    "lastUpdated": {
+      "$date": "2015-08-09T18:15:06.000Z"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "573a1392f29313caabcd9a10"
+  },
+  "plot": "Famous motor-racing champion Joe Greer returns to his hometown to compete in a local race. He discovers his younger brother has aspirations to become a racing champion and during the race ...",
+  "genres": [
+    "Drama",
+    "Action"
+  ],
+  "runtime": 85,
+  "cast": [
+    "James Cagney",
+    "Joan Blondell",
+    "Ann Dvorak",
+    "Eric Linden"
+  ],
+  "num_mflix_comments": 1,
+  "poster": "https://m.media-amazon.com/images/M/MV5BMDg0OTc2YjUtYWMzZi00YWIxLTkwMjEtODFjYjhkOGI2ZWQwXkEyXkFqcGdeQXVyMjUxODE0MDY@._V1_SY1000_SX677_AL_.jpg",
+  "title": "The Crowd Roars",
+  "fullplot": "Famous motor-racing champion Joe Greer returns to his hometown to compete in a local race. He discovers his younger brother has aspirations to become a racing champion and during the race Joe loses his nerve when another driver his killed, leaving his brother to win. Joe's luck takes a plunge while his brother rises to height of fame.",
+  "languages": [
+    "English"
+  ],
+  "released": {
+    "$date": {
+      "$numberLong": "-1190073600000"
+    }
+  },
+  "directors": [
+    "Howard Hawks"
+  ],
+  "writers": [
+    "John Bright",
+    "Niven Busch",
+    "Kubec Glasmon",
+    "Howard Hawks (story)",
+    "Seton I. Miller"
+  ],
+  "awards": {
+    "wins": 0,
+    "nominations": 1,
+    "text": "1 nomination."
+  },
+  "lastupdated": "2015-08-25 00:03:34.743000000",
+  "year": 1932,
+  "imdb": {
+    "rating": 6.4,
+    "votes": 663,
+    "id": 22792
+  },
+  "countries": [
+    "USA"
+  ],
+  "type": "movie",
+  "tomatoes": {
+    "viewer": {
+      "rating": 2.9,
+      "numReviews": 40,
+      "meter": 25
+    },
+    "production": "MGM",
+    "lastUpdated": {
+      "$date": "2015-06-28T19:58:39.000Z"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "573a1392f29313caabcd9a76"
+  },
+  "plot": "In this romance a librarian takes a cruise and falls for an unobtainable man, a district attorney married to a crippled woman.",
+  "genres": [
+    "Drama",
+    "Romance"
+  ],
+  "runtime": 85,
+  "rated": "APPROVED",
+  "cast": [
+    "Barbara Stanwyck",
+    "Adolphe Menjou",
+    "Ralph Bellamy",
+    "Dorothy Peterson"
+  ],
+  "num_mflix_comments": 1,
+  "poster": "https://m.media-amazon.com/images/M/MV5BMjEzNTU5NTk2N15BMl5BanBnXkFtZTgwMzA2NTAwMjE@._V1_SY1000_SX677_AL_.jpg",
+  "title": "Forbidden",
+  "fullplot": "On a cruise to Cuba, Lulu Smith falls in love with Bob Grover. Back home, she breaks off the romance when he tells her he is married. Lulu has a baby, but doesn't tell Bob, who turns out to be a rising politician. She passes herself off as the baby's nanny. When Bob learns what is going on, he adopts the little girl, not telling his wife or anyone else where she came from. Lulu gets a job at a newspaper. Things get complicated when the editor gets the dirt on Grover, but also wants to marry Lulu.",
+  "languages": [
+    "English",
+    "French"
+  ],
+  "released": {
+    "$date": {
+      "$numberLong": "-1198022400000"
+    }
+  },
+  "directors": [
+    "Frank Capra"
+  ],
+  "writers": [
+    "Frank Capra (story)",
+    "Jo Swerling (adaptation)"
+  ],
+  "awards": {
+    "wins": 0,
+    "nominations": 1,
+    "text": "1 nomination."
+  },
+  "lastupdated": "2015-09-05 00:24:21.237000000",
+  "year": 1932,
+  "imdb": {
+    "rating": 7,
+    "votes": 831,
+    "id": 22905
+  },
+  "countries": [
+    "USA"
+  ],
+  "type": "movie",
+  "tomatoes": {
+    "viewer": {
+      "rating": 3.5,
+      "numReviews": 154,
+      "meter": 63
+    },
+    "production": "Columbia Pictures",
+    "lastUpdated": {
+      "$date": "2015-08-23T18:57:35.000Z"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "573a1392f29313caabcd9aab"
+  },
+  "plot": "A group of very different individuals staying at a luxurious hotel in Berlin deal with each of their respective dramas.",
+  "genres": [
+    "Drama",
+    "Romance"
+  ],
+  "runtime": 112,
+  "rated": "PASSED",
+  "cast": [
+    "Greta Garbo",
+    "John Barrymore",
+    "Joan Crawford",
+    "Wallace Beery"
+  ],
+  "poster": "https://m.media-amazon.com/images/M/MV5BODc5OWY0MWQtZjgzMS00YTA1LTk1ZmEtY2VmYTgwYmU4ZjAwXkEyXkFqcGdeQXVyMDI2NDg0NQ@@._V1_SY1000_SX677_AL_.jpg",
+  "title": "Grand Hotel",
+  "fullplot": "Berlin's plushest, most expensive hotel is the setting where in the words of Dr. Otternschlag \"People come, people go. Nothing ever happens.\". The doctor is usually drunk so he missed the fact that Baron von Geigern is broke and trying to steal eccentric dancer Grusinskaya's pearls. He ends up stealing her heart instead. Powerful German businessman Preysing brow beats Kringelein, one of his company's lowly bookkeepers but it is the terminally ill Kringelein who holds all the cards in the end. Meanwhile, the Baron also steals the heart of Preysing's mistress, Flaemmchen, but she doesn't end up with either one of them in the end...",
+  "languages": [
+    "English",
+    "Russian"
+  ],
+  "released": {
+    "$date": {
+      "$numberLong": "-1177286400000"
+    }
+  },
+  "directors": [
+    "Edmund Goulding"
+  ],
+  "writers": [
+    "Vicki Baum (by)",
+    "William Absalom Drake (play)"
+  ],
+  "awards": {
+    "wins": 2,
+    "nominations": 1,
+    "text": "Won 1 Oscar. Another 1 win & 1 nomination."
+  },
+  "lastupdated": "2015-08-24 00:02:32.743000000",
+  "year": 1932,
+  "imdb": {
+    "rating": 7.6,
+    "votes": 12001,
+    "id": 22958
+  },
+  "countries": [
+    "USA"
+  ],
+  "type": "movie",
+  "tomatoes": {
+    "viewer": {
+      "rating": 3.8,
+      "numReviews": 6809,
+      "meter": 77
+    },
+    "dvd": {
+      "$date": "2004-02-03T00:00:00.000Z"
+    },
+    "critic": {
+      "rating": 7.8,
+      "numReviews": 35,
+      "meter": 86
+    },
+    "lastUpdated": {
+      "$date": "2015-09-10T19:09:54.000Z"
+    },
+    "consensus": "Perhaps less a true film than a series of star-studded vignettes, Grand Hotel still remains an entertaining look back at a bygone Hollywood era.",
+    "rotten": 5,
+    "production": "MGM Home Entertainment",
+    "fresh": 30
+  },
+  "num_mflix_comments": 0
+},
+{
+  "_id": {
+    "$oid": "573a1392f29313caabcd9c1b"
+  },
+  "plot": "Bank clerk William Marble is desperate for money to pay his family's bills. When his wealthy nephew visits, Marble asks him for a loan, but the young man refuses. Marble decides to kill his...",
+  "genres": [
+    "Crime",
+    "Drama"
+  ],
+  "runtime": 81,
+  "rated": "PASSED",
+  "cast": [
+    "Charles Laughton",
+    "Maureen O'Sullivan",
+    "Dorothy Peterson",
+    "Verree Teasdale"
+  ],
+  "num_mflix_comments": 0,
+  "title": "Payment Deferred",
+  "fullplot": "Bank clerk William Marble is desperate for money to pay his family's bills. When his wealthy nephew visits, Marble asks him for a loan, but the young man refuses. Marble decides to kill his nephew. It is a twisted path to justice after Marble is transformed by the crime he committed and the wealth he gains.",
+  "languages": [
+    "English"
+  ],
+  "released": {
+    "$date": {
+      "$numberLong": "-1172361600000"
+    }
+  },
+  "directors": [
+    "Lothar Mendes"
+  ],
+  "writers": [
+    "Ernest Vajda (screen play)",
+    "Claudine West (screen play)",
+    "Jeffrey Dell (based upon the play by)"
+  ],
+  "awards": {
+    "wins": 1,
+    "nominations": 0,
+    "text": "1 win."
+  },
+  "lastupdated": "2015-06-24 00:22:17.033000000",
+  "year": 1932,
+  "imdb": {
+    "rating": 7,
+    "votes": 411,
+    "id": 23326
+  },
+  "countries": [
+    "USA"
+  ],
+  "type": "movie",
+  "tomatoes": {
+    "viewer": {
+      "rating": 3.4,
+      "numReviews": 94,
+      "meter": 82
+    },
+    "production": "MGM",
+    "lastUpdated": {
+      "$date": "2015-09-16T17:50:11.000Z"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "573a1392f29313caabcd9c4c"
+  },
+  "countries": [
+    "France"
+  ],
+  "genres": [
+    "Drama"
+  ],
+  "runtime": 91,
+  "cast": [
+    "Harry Baur",
+    "Robert Lynen",
+    "Louis Gauthier",
+    "Simone Aubry"
+  ],
+  "num_mflix_comments": 1,
+  "poster": "https://m.media-amazon.com/images/M/MV5BMzZiOWVhNDgtOGJjYy00OWI5LThiMTMtYTZjYjIyYzU2MDJiL2ltYWdlL2ltYWdlXkEyXkFqcGdeQXVyMDI3OTIzOA@@._V1_SY1000_SX677_AL_.jpg",
+  "title": "The Red Head",
+  "lastupdated": "2015-06-03 00:02:33.337000000",
+  "languages": [
+    "French"
+  ],
+  "released": {
+    "$date": {
+      "$numberLong": "-1130457600000"
+    }
+  },
+  "directors": [
+    "Julien Duvivier"
+  ],
+  "writers": [
+    "Jules Renard (novel)",
+    "Julien Duvivier (screenplay)"
+  ],
+  "awards": {
+    "wins": 1,
+    "nominations": 0,
+    "text": "1 win."
+  },
+  "year": 1932,
+  "imdb": {
+    "rating": 7.6,
+    "votes": 272,
+    "id": 23345
+  },
+  "type": "movie",
+  "tomatoes": {
+    "viewer": {
+      "rating": 4.2,
+      "numReviews": 104,
+      "meter": 100
+    },
+    "dvd": {
+      "$date": "2009-02-24T00:00:00.000Z"
+    },
+    "production": "Divisa Home Video",
+    "lastUpdated": {
+      "$date": "2015-09-01T18:51:07.000Z"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "573a1392f29313caabcd9c5d"
+  },
+  "plot": "The owner of a rubber plantation becomes involved with the new wife of one of his employees.",
+  "genres": [
+    "Drama",
+    "Romance"
+  ],
+  "runtime": 83,
+  "rated": "PASSED",
+  "cast": [
+    "Clark Gable",
+    "Jean Harlow",
+    "Gene Raymond",
+    "Mary Astor"
+  ],
+  "num_mflix_comments": 0,
+  "poster": "https://m.media-amazon.com/images/M/MV5BOWY4OWMxM2QtOTJmNi00NDJiLTk2MjQtZTJhNmY2MmZkMDgzXkEyXkFqcGdeQXVyNjc0MzMzNjA@._V1_SY1000_SX677_AL_.jpg",
+  "title": "Red Dust",
+  "fullplot": "Conditions are spartan on Dennis Carson's Indochina rubber plantation during a dusty dry monsoon. The latest boat upriver brings Carson an unwelcome guest: Vantine, a floozy from Saigon, hoping to evade the police by a stay upcountry. But Carson, initially uninterested, soon succumbs to Vantine's ostentatious charms...until the arrival of surveyor Gary Willis, ill with malaria, and his refined but sensuous wife Barbara. Now the rains begin, and passion flows like water...",
+  "languages": [
+    "English"
+  ],
+  "released": {
+    "$date": {
+      "$numberLong": "-1173744000000"
+    }
+  },
+  "directors": [
+    "Victor Fleming"
+  ],
+  "writers": [
+    "John Lee Mahin (screen play)",
+    "Wilson Collison (from the play by)"
+  ],
+  "awards": {
+    "wins": 1,
+    "nominations": 0,
+    "text": "1 win."
+  },
+  "lastupdated": "2015-07-13 00:10:45.307000000",
+  "year": 1932,
+  "imdb": {
+    "rating": 7.4,
+    "votes": 2530,
+    "id": 23382
+  },
+  "countries": [
+    "USA"
+  ],
+  "type": "movie",
+  "tomatoes": {
+    "viewer": {
+      "rating": 2.9,
+      "numReviews": 8
+    },
+    "production": "Tower Pictures",
+    "lastUpdated": {
+      "$date": "2015-09-15T19:42:56.000Z"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "573a1392f29313caabcd9ca6"
+  },
+  "plot": "An ambitious and near insanely violent gangster climbs the ladder of success in the mob, but his weaknesses prove to be his downfall.",
+  "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+  ],
+  "runtime": 93,
+  "rated": "PASSED",
+  "cast": [
+    "Paul Muni",
+    "Ann Dvorak",
+    "Karen Morley",
+    "Osgood Perkins"
+  ],
+  "num_mflix_comments": 1,
+  "poster": "https://m.media-amazon.com/images/M/MV5BYmMxZTU2ZDUtM2Y1MS00ZWFmLWJlN2UtNzI0OTJiOTYzMTk3XkEyXkFqcGdeQXVyMjUxODE0MDY@._V1_SY1000_SX677_AL_.jpg",
+  "title": "Scarface",
+  "fullplot": "Johnny Lovo rises to the head of the bootlegging crime syndicate on the south side of Chicago following the murder of former head, Big Louis Costillo. Johnny contracted Big Louis' bodyguard, Tony Camonte, to make the hit on his boss. Tony becomes Johnny's second in command. Johnny is not averse to killing anyone who gets in his and Johnny's way. As Tony is thinking bigger than Johnny and is not afraid of anyone or anything, Tony increasingly makes decisions on his own instead of following Johnny's orders, especially in not treading on the north side run by an Irish gang led by a man named O'Hara, of whom Johnny is afraid. Tony's murder spree increases, he taking out anyone who stands in his and Johnny's way of absolute control on the south side, and in Tony's view absolute control of the entire city. Tony's actions place an unspoken strain between Tony and Johnny to the point of the two knowing that they can't exist in their idealized world with the other. Tony's ultimate downfall may be one of two women in his life: Poppy, Johnny's girlfriend to who Tony is attracted; and Tony's eighteen year old sister, Cesca, who is self-professed to be older mentally than her years much to Tony's chagrin, he who will do anything to protect her innocence. Cesca ultimately comes to the realization that she is a lot more similar to her brother than she first imagined.",
+  "languages": [
+    "English"
+  ],
+  "released": {
+    "$date": {
+      "$numberLong": "-1190678400000"
+    }
+  },
+  "directors": [
+    "Howard Hawks",
+    "Richard Rosson"
+  ],
+  "writers": [
+    "Armitage Trail (novel)",
+    "Ben Hecht (screen story)",
+    "Seton I. Miller (continuity)",
+    "John Lee Mahin (continuity)",
+    "W.R. Burnett (continuity)",
+    "Seton I. Miller (dialogue)",
+    "John Lee Mahin (dialogue)",
+    "W.R. Burnett (dialogue)"
+  ],
+  "awards": {
+    "wins": 2,
+    "nominations": 0,
+    "text": "2 wins."
+  },
+  "lastupdated": "2015-09-03 00:32:16.227000000",
+  "year": 1932,
+  "imdb": {
+    "rating": 7.8,
+    "votes": 18334,
+    "id": 23427
+  },
+  "countries": [
+    "USA"
+  ],
+  "type": "movie",
+  "tomatoes": {
+    "viewer": {
+      "rating": 3.9,
+      "numReviews": 25579,
+      "meter": 86
+    },
+    "dvd": {
+      "$date": "2007-05-22T00:00:00.000Z"
+    },
+    "critic": {
+      "rating": 8.7,
+      "numReviews": 34,
+      "meter": 100
+    },
+    "lastUpdated": {
+      "$date": "2015-09-14T19:30:50.000Z"
+    },
+    "rotten": 0,
+    "production": "Universal Pictures",
+    "fresh": 34
+  }
+},
+{
+  "_id": {
+    "$oid": "573a1392f29313caabcd9caa"
+  },
+  "plot": "Many passengers on the Shanghai Express are more concerned that the notorious Shanghai Lil is on board than the fact that a civil war is going on that may make the trip take more than three...",
+  "genres": [
+    "Adventure",
+    "Drama",
+    "Romance"
+  ],
+  "runtime": 82,
+  "rated": "PASSED",
+  "cast": [
+    "Marlene Dietrich",
+    "Clive Brook",
+    "Anna May Wong",
+    "Warner Oland"
+  ],
+  "num_mflix_comments": 0,
+  "poster": "https://m.media-amazon.com/images/M/MV5BMDc3ODRlZDktY2M2MC00Y2UxLWI1MWMtODkyYjI1NzQyNjIwXkEyXkFqcGdeQXVyMDI2NDg0NQ@@._V1_SY1000_SX677_AL_.jpg",
+  "title": "Shanghai Express",
+  "fullplot": "Many passengers on the Shanghai Express are more concerned that the notorious Shanghai Lil is on board than the fact that a civil war is going on that may make the trip take more than three days. The British Army doctor, Donald Harvey, knew Lil before she became a famous \"coaster.\" A fellow passenger defines a coaster as \"a woman who lives by her wits along the China coast.\" When Chinese guerillas stop the train, Dr. Harvey is selected as the hostage. Lil saves him, but can she make him believe that she really hasn't changed from the woman he loved five years before?",
+  "languages": [
+    "English",
+    "French",
+    "Cantonese",
+    "German"
+  ],
+  "released": {
+    "$date": {
+      "$numberLong": "-1195603200000"
+    }
+  },
+  "directors": [
+    "Josef von Sternberg"
+  ],
+  "writers": [
+    "Jules Furthman (screen play by)",
+    "Harry Hervey (based on the story by)"
+  ],
+  "awards": {
+    "wins": 0,
+    "nominations": 3,
+    "text": "Won 1 Oscar. Another 2 nominations."
+  },
+  "lastupdated": "2015-08-09 00:18:18.943000000",
+  "year": 1932,
+  "imdb": {
+    "rating": 7.5,
+    "votes": 4288,
+    "id": 23458
+  },
+  "countries": [
+    "USA"
+  ],
+  "type": "movie",
+  "tomatoes": {
+    "viewer": {
+      "rating": 3.9,
+      "numReviews": 1452,
+      "meter": 82
+    },
+    "dvd": {
+      "$date": "1993-10-20T00:00:00.000Z"
+    },
+    "critic": {
+      "rating": 8.6,
+      "numReviews": 15,
+      "meter": 100
+    },
+    "lastUpdated": {
+      "$date": "2015-09-10T19:14:21.000Z"
+    },
+    "rotten": 0,
+    "production": "Paramount Pictures",
+    "fresh": 15
+  }
+},
+{
+  "_id": {
+    "$oid": "573a1392f29313caabcd9cce"
+  },
+  "plot": "John has lead a solitary life for thirty years since the death of Moonyeen Clare. But now Owens, a close friend, insists that he care for his niece, Kathleen, orphaned when her parents were...",
+  "genres": [
+    "Drama",
+    "Romance"
+  ],
+  "runtime": 98,
+  "rated": "APPROVED",
+  "cast": [
+    "Norma Shearer",
+    "Fredric March",
+    "Leslie Howard",
+    "O.P. Heggie"
+  ],
+  "poster": "https://m.media-amazon.com/images/M/MV5BNDAyZjgyOTctMmI0OC00NjBhLTk5OGItYWZmMDBjMTMzNjg0XkEyXkFqcGdeQXVyNjE5MjUyOTM@._V1_SY1000_SX677_AL_.jpg",
+  "title": "Smilin' Through",
+  "fullplot": "John has lead a solitary life for thirty years since the death of Moonyeen Clare. But now Owens, a close friend, insists that he care for his niece, Kathleen, orphaned when her parents were lost at sea. Kathleen is five, but the years pass and now she is a young woman who is the image of Moonyeen. Willy wants Kathleen for his wife, but Sparks fly when she meets Kenneth Wayne one dark and stormy night. John is horrified for it was Wayne's father who shot Moonyeen dead on her wedding day and John has never found him or forgiven the family. When Ken goes off to war, John forbids any marriage and Ken agrees, while Kathleen does not. When Ken returns four years later when the war is over, he is crippled. He conceals his condition and makes plans to leave for America.",
+  "languages": [
+    "English"
+  ],
+  "released": {
+    "$date": {
+      "$numberLong": "-1176163200000"
+    }
+  },
+  "directors": [
+    "Sidney Franklin"
+  ],
+  "writers": [
+    "Jane Cowl (play)",
+    "James B. Fagan (dialogue)",
+    "Jane Murfin (play)",
+    "Donald Ogden Stewart (dialogue)",
+    "Ernest Vajda",
+    "Claudine West"
+  ],
+  "awards": {
+    "wins": 2,
+    "nominations": 0,
+    "text": "Nominated for 1 Oscar. Another 1 win."
+  },
+  "lastupdated": "2015-04-19 00:49:42.517000000",
+  "year": 1932,
+  "imdb": {
+    "rating": 7,
+    "votes": 546,
+    "id": 23488
+  },
+  "countries": [
+    "USA"
+  ],
+  "type": "movie",
+  "tomatoes": {
+    "viewer": {
+      "rating": 3.7,
+      "numReviews": 145,
+      "meter": 80
+    },
+    "dvd": {
+      "$date": "1993-12-15T00:00:00.000Z"
+    },
+    "lastUpdated": {
+      "$date": "2015-07-04T19:20:43.000Z"
+    }
+  },
+  "num_mflix_comments": 0
+},
+{
+  "_id": {
+    "$oid": "573a1392f29313caabcd9d4a"
+  },
+  "plot": "A condemned murderer, in the process of being executed, relives the events that led to his being sentenced to die in the electric chair.",
+  "genres": [
+    "Drama",
+    "Thriller"
+  ],
+  "runtime": 67,
+  "cast": [
+    "Edward G. Robinson",
+    "Vivienne Osborne",
+    "Guy Kibbee",
+    "Preston Foster"
+  ],
+  "poster": "https://m.media-amazon.com/images/M/MV5BZWFjM2JmYjQtODY3YS00M2Q1LTliNjctYmJjOWI0NzUwYjg5XkEyXkFqcGdeQXVyMjUxODE0MDY@._V1_SY1000_SX677_AL_.jpg",
+  "title": "Two Seconds",
+  "fullplot": "Allen claims he his being executed for the wrong murder. Flashbacks show him working with Clark as a riveter. When he makes a killing on the horses he meets Shirley and gets married. When Clark tells him Shirley is unfaithful they fight and Clark falls to his death. Later he finds that Clark was telling the truth.",
+  "languages": [
+    "English"
+  ],
+  "released": {
+    "$date": {
+      "$numberLong": "-1186444800000"
+    }
+  },
+  "directors": [
+    "Mervyn LeRoy"
+  ],
+  "writers": [
+    "Elliott Lester (play)",
+    "Harvey F. Thew (adaptation)"
+  ],
+  "awards": {
+    "wins": 1,
+    "nominations": 0,
+    "text": "1 win."
+  },
+  "lastupdated": "2015-09-04 00:30:22.147000000",
+  "year": 1932,
+  "imdb": {
+    "rating": 6.9,
+    "votes": 528,
+    "id": 23629
+  },
+  "countries": [
+    "USA"
+  ],
+  "type": "movie",
+  "tomatoes": {
+    "viewer": {
+      "rating": 3.6,
+      "numReviews": 105,
+      "meter": 75
+    },
+    "production": "Warner Bros.",
+    "lastUpdated": {
+      "$date": "2015-08-27T18:01:11.000Z"
+    }
+  },
+  "num_mflix_comments": 0
+}]
